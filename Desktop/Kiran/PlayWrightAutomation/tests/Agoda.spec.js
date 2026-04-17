@@ -1,5 +1,5 @@
 const{test, expect} = require("@playwright/test")
-
+//code added
 test.describe.configure({mode: 'parallel'})
 test("Home page test", async({browser}) =>
 {
